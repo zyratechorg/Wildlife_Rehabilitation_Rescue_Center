@@ -1,0 +1,439 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate & Support Wildlife Recovery &mdash; Wildroots Rescue Center</title>
+  <meta name="description" content="Support wildlife rehabilitation and emergency care. Your tax-deductible contribution provides diagnostic medicine, nutritious prey species, and flight aviary conditioning.">
+  <link rel="canonical" href="https://wildrootsrescue.org/donate.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" id="wr-bootstrap-css">
+  <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="visually-hidden-focusable p-3 bg-dark text-white position-absolute top-0 start-0 z-3">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <nav class="navbar navbar-expand-xl py-3" aria-label="Main Navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+          <span class="brand-title">
+            <span class="brand-main">WILDROOTS</span>
+            <span class="brand-tag">Rescue Center</span>
+          </span>
+        </a>
+
+                <div class="collapse navbar-collapse d-none d-xl-flex justify-content-center" id="desktopNav">
+          <ul class="navbar-nav align-items-center gap-1">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Home
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="index.html"><i class="bi bi-house-door text-success me-2"></i>Home 1 &mdash; Storytelling</a></li>
+                <li><a class="dropdown-item" href="home-2.html"><i class="bi bi-compass text-success me-2"></i>Home 2 &mdash; Documentary & Case Study</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="rescue-rehabilitation.html">Rescue &amp; Rehabilitation</a></li>
+            <li class="nav-item"><a class="nav-link" href="wildlife-programs.html">Wildlife Programs</a></li>
+            <li class="nav-item"><a class="nav-link active" href="donate.html">Donate</a></li>
+            <li class="nav-item"><a class="nav-link" href="volunteer.html">Volunteer</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+                <div class="d-flex align-items-center gap-2">
+          <!-- Light/Dark Theme Switch (Desktop only) -->
+          <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+            <i class="bi bi-sun-fill"></i>
+          </button>
+          <!-- RTL Layout Switch (Desktop only) -->
+          <button type="button" class="rtl-toggle-btn d-none d-xl-inline-flex" id="rtlToggle" aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+
+          <!-- Emergency CTA Button (Desktop only) -->
+          <a href="wildlife-emergency.html" class="btn-wr-emergency text-nowrap d-none d-xl-inline-flex">
+            <span class="pulse-dot"></span>
+            <span>Wildlife Emergency</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle (Mobile & Tab only) -->
+          <button class="navbar-toggler border-0 d-xl-none p-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNavDrawer" aria-controls="mobileNavDrawer" aria-label="Open Navigation Menu">
+            <i class="bi bi-list fs-2 text-primary"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNavDrawer" aria-labelledby="mobileNavDrawerLabel">
+    <div class="offcanvas-header">
+      <div class="d-flex align-items-center gap-2">
+        <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="32" height="32">
+        <h5 class="offcanvas-title font-heading mb-0" id="mobileNavDrawerLabel">Wildroots</h5>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <!-- Mobile Navigation Links (Exact Match with Desktop Navbar) -->
+      <div class="accordion offcanvas-nav" id="mobileNavAccordion">
+        <!-- Home Dropdown Accordion -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingMobileHome">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMobileHome" aria-expanded="false" aria-controls="collapseMobileHome">
+              Home
+            </button>
+          </h2>
+          <div id="collapseMobileHome" class="accordion-collapse collapse" aria-labelledby="headingMobileHome" data-bs-parent="#mobileNavAccordion">
+            <div class="accordion-body">
+              <a href="index.html">Home 1 &mdash; Storytelling</a>
+              <a href="home-2.html">Home 2 &mdash; Documentary &amp; Case Study</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="rescue-rehabilitation.html" class="nav-link">Rescue &amp; Rehabilitation</a>
+        <a href="wildlife-programs.html" class="nav-link">Wildlife Programs</a>
+        <a href="donate.html" class="nav-link active">Donate</a>
+        <a href="volunteer.html" class="nav-link">Volunteer</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Drawer Actions: Theme, RTL & Emergency (Inside Menu Page) -->
+      <div class="drawer-actions mt-auto pt-3 border-top">
+        <div class="drawer-actions-row mb-3">
+          <div class="drawer-control-item">
+            <button type="button" class="theme-toggle-btn" aria-label="Toggle theme">
+              <i class="bi bi-moon-stars-fill"></i>
+              <i class="bi bi-sun-fill"></i>
+            </button>
+            <span class="drawer-control-label">Theme</span>
+          </div>
+          <div class="drawer-control-item">
+            <button type="button" class="rtl-toggle-btn" aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+            <span class="drawer-control-label">RTL Layout</span>
+          </div>
+        </div>
+        <a href="wildlife-emergency.html" class="btn-wr-emergency text-center w-100 py-3">
+          <span class="pulse-dot"></span>
+          <span>Wildlife Emergency</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    
+    <!-- Hero / Header -->
+    <section class="section-py-sm bg-alt border-bottom text-center" aria-label="Page Header">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-2 small justify-content-center">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Donate</li>
+          </ol>
+        </nav>
+        <span class="eyebrow mx-auto">Support Native Wildlife</span>
+        <h1 class="display-2 mb-3">Help Wildlife Return to the Wild.</h1>
+        <p class="lead mb-0 max-w-800 mx-auto">
+          Your tax-deductible gift directly funds critical veterinary medicine, species-appropriate natural prey nutrition, pediatric incubators, and aviary conditioning.
+        </p>
+      </div>
+    </section>
+
+    <!-- Donation Interface Section -->
+    <section class="section-py" aria-labelledby="donationFormHeading">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          
+          <!-- Donation Box (Left Column) -->
+          <div class="col-lg-7">
+            <div class="donation-box">
+              <span class="eyebrow">Secure Contribution Form</span>
+              <h2 id="donationFormHeading" class="h3 font-heading mb-4">Choose Your Gift Amount</h2>
+
+              <!-- Frequency Toggle -->
+              <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+                <span class="fw-semibold">Giving Frequency:</span>
+                <div class="frequency-switch mb-0">
+                  <button type="button" class="frequency-btn active" data-freq="one-time">One-Time</button>
+                  <button type="button" class="frequency-btn" data-freq="monthly">Monthly Sustainer</button>
+                </div>
+              </div>
+
+              <!-- Amount Buttons -->
+              <div class="amount-grid">
+                <button type="button" class="amount-btn" data-amount="25">
+                  $25
+                  <span class="sub-text">Intake Care</span>
+                </button>
+                <button type="button" class="amount-btn active" data-amount="50">
+                  $50
+                  <span class="sub-text">2-Wk Nutrition</span>
+                </button>
+                <button type="button" class="amount-btn" data-amount="100">
+                  $100
+                  <span class="sub-text">Diagnostics/ICU</span>
+                </button>
+                <button type="button" class="amount-btn" data-amount="250">
+                  $250
+                  <span class="sub-text">Flight Aviary</span>
+                </button>
+              </div>
+
+              <!-- Custom Amount Input -->
+              <div class="custom-amount-wrap">
+                <span class="currency-sign">$</span>
+                <input type="number" class="custom-amount-input" placeholder="Or enter custom amount (USD)" min="5" step="5" aria-label="Custom donation amount">
+              </div>
+
+              <!-- Dynamic Impact Box -->
+              <div class="donation-impact-card">
+                <div class="d-flex gap-2 align-items-start">
+                  <i class="bi bi-sparkles text-success fs-5"></i>
+                  <div>
+                    <strong>Illustrative Allocation:</strong>
+                    <span class="donation-impact-text">Provides two weeks of species-appropriate fresh nutrition and therapeutic supplements for a recovering raptor or waterfowl.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Donor Details Form -->
+              <h5 class="font-heading mb-3 pt-2">Donor Information</h5>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="donorFirstName" class="form-label">First Name</label>
+                  <input type="text" class="form-control" id="donorFirstName" placeholder="Jane" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="donorLastName" class="form-label">Last Name</label>
+                  <input type="text" class="form-control" id="donorLastName" placeholder="Doe" required>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="donorEmail" class="form-label">Email Address (For Tax Receipt)</label>
+                <input type="email" class="form-control" id="donorEmail" placeholder="jane.doe@example.com" required>
+              </div>
+
+              <div class="mb-4">
+                <label for="donorDedication" class="form-label">Dedication / In Honor Of (Optional)</label>
+                <input type="text" class="form-control" id="donorDedication" placeholder="e.g. In memory of Luna, lover of owls">
+              </div>
+
+              <!-- Payment Method Placeholder Tabs -->
+              <h5 class="font-heading mb-3">Payment Method (Demo Only)</h5>
+              <ul class="nav nav-pills mb-3" id="paymentTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active btn-sm" id="card-tab" data-bs-toggle="pill" data-bs-target="#pill-card" type="button" role="tab" aria-selected="true"><i class="bi bi-credit-card me-1"></i> Credit / Debit Card</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link btn-sm" id="paypal-tab" data-bs-toggle="pill" data-bs-target="#pill-paypal" type="button" role="tab" aria-selected="false"><i class="bi bi-paypal me-1"></i> PayPal</button>
+                </li>
+              </ul>
+              <div class="tab-content p-3 border rounded-3 bg-alt mb-4">
+                <div class="tab-pane fade show active" id="pill-card" role="tabpanel">
+                  <div class="row g-2">
+                    <div class="col-12">
+                      <input type="text" class="form-control" placeholder="•••• •••• •••• 4242 (Demo Field)" disabled>
+                    </div>
+                    <div class="col-6">
+                      <input type="text" class="form-control" placeholder="MM / YY" disabled>
+                    </div>
+                    <div class="col-6">
+                      <input type="text" class="form-control" placeholder="CVC" disabled>
+                    </div>
+                  </div>
+                  <small class="text-muted d-block mt-2"><i class="bi bi-lock me-1"></i> No actual card details are accepted or transmitted in this template.</small>
+                </div>
+                <div class="tab-pane fade" id="pill-paypal" role="tabpanel">
+                  <p class="small text-muted mb-0">PayPal checkout integration placeholder. Connects with PayPal REST API in production.</p>
+                </div>
+              </div>
+
+              <!-- Disclaimer Banner -->
+              <div class="demo-disclaimer-banner mb-4">
+                <i class="bi bi-info-circle-fill"></i>
+                <div class="small">
+                  <strong>Transparent Notice:</strong> This donation interface is a front-end template demonstration. Clicking the button below simulates an approved transaction without charging your card.
+                </div>
+              </div>
+
+              <button type="button" class="btn-wr-primary w-100 py-3 btn-donate-submit fs-6">
+                <i class="bi bi-heart-fill me-1"></i> Complete Contribution (<span class="donation-summary-amount">$50 One-Time</span>)
+              </button>
+            </div>
+          </div>
+
+          <!-- Trust & Impact Sidebar (Right Column) -->
+          <div class="col-lg-5">
+            <div class="sticky-top" style="top: 100px;">
+              
+              <!-- Stewardship Card -->
+              <div class="wr-card mb-4">
+                <span class="eyebrow">Financial Stewardship</span>
+                <h4 class="h5 font-heading mb-3">Where Your Contribution Goes</h4>
+                <div class="d-flex flex-column gap-3 small text-muted">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span>Clinical Veterinary Care & Medicine</span>
+                    <strong>54%</strong>
+                  </div>
+                  <div class="progress" style="height: 6px;">
+                    <div class="progress-bar bg-success" style="width: 54%;"></div>
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span>Species-Appropriate Diets & Nutrition</span>
+                    <strong>26%</strong>
+                  </div>
+                  <div class="progress" style="height: 6px;">
+                    <div class="progress-bar bg-success" style="width: 26%;"></div>
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span>Aviaries & Habitat Maintenance</span>
+                    <strong>12%</strong>
+                  </div>
+                  <div class="progress" style="height: 6px;">
+                    <div class="progress-bar bg-success" style="width: 12%;"></div>
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span>Public Outreach & Prevention Education</span>
+                    <strong>8%</strong>
+                  </div>
+                  <div class="progress" style="height: 6px;">
+                    <div class="progress-bar bg-success" style="width: 8%;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Other Ways to Give -->
+              <div class="wr-card bg-alt border-0 mb-4">
+                <h5 class="font-heading mb-3">Other Ways to Support</h5>
+                <ul class="list-unstyled d-flex flex-column gap-2 small text-muted mb-0">
+                  <li><i class="bi bi-check2 text-success me-2"></i><strong>Wishlist Items:</strong> Paper towels, heating pads, and heavy towels.</li>
+                  <li><i class="bi bi-check2 text-success me-2"></i><strong>Estate & Planned Giving:</strong> Preserve wildlife corridors for decades.</li>
+                  <li><i class="bi bi-check2 text-success me-2"></i><strong>Corporate Matching:</strong> Many employers match charitable donations 1:1.</li>
+                </ul>
+              </div>
+
+              <!-- Supporter Quote -->
+              <div class="wr-card border-0 p-4" style="background: var(--wr-primary-subtle);">
+                <p class="fst-italic small mb-2">
+                  "Seeing Orion the Barred Owl take flight after two months of intense care proved to me that every dollar given here directly saves a life."
+                </p>
+                <div class="fw-bold small text-primary">&mdash; Mark T., Monthly Wildlife Sustainer</div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand footer-brand mb-3" href="index.html">
+            <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+            <span class="brand-title">
+              <span class="brand-main">WILDROOTS</span>
+              <span class="brand-tag">Rescue Center</span>
+            </span>
+          </a>
+          <p class="mb-3">
+            A fictional non-profit wildlife hospital and rehabilitation sanctuary dedicated to emergency rescue, clinical care, and the release of native wildlife.
+          </p>
+          <div class="footer-social-links d-flex align-items-center gap-2 mb-3">
+            <a href="https://facebook.com" class="footer-social-btn" aria-label="Wildroots on Facebook" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com" class="footer-social-btn" aria-label="Wildroots on Instagram" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com" class="footer-social-btn" aria-label="Wildroots on X" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com" class="footer-social-btn" aria-label="Wildroots on YouTube" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-youtube"></i>
+            </a>
+            <a href="https://linkedin.com" class="footer-social-btn" aria-label="Wildroots on LinkedIn" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+          <p class="small text-muted mb-0">
+            Fictional Template Demonstration. No real veterinary care, commercial services, or government certifications are represented.
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h5>Rescue & Rehab</h5>
+          <ul class="footer-links">
+            <li><a href="rescue-rehabilitation.html">Overview</a></li>
+            <li><a href="intake.html">Intake & Assessment</a></li>
+            <li><a href="rehabilitation.html">Rehabilitation Care</a></li>
+            <li><a href="release-programs.html">Release Programs</a></li>
+            <li><a href="care-process.html">6-Stage Pathway</a></li>
+            <li><a href="wildlife-emergency.html" class="text-warning">Emergency Triage</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h5>Get Involved</h5>
+          <ul class="footer-links">
+            <li><a href="donate.html">Donate to Wildlife</a></li>
+            <li><a href="volunteer.html">Volunteer Opportunities</a></li>
+            <li><a href="species.html">Species We Help</a></li>
+            <li><a href="conservation-education.html">Conservation Education</a></li>
+            <li><a href="community-outreach.html">Community Outreach</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h5>Contact & Hours</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt me-2 text-warning"></i>4800 Wildwood Ridge Road, Oak Ridge</p>
+          <p class="mb-1"><i class="bi bi-envelope me-2 text-warning"></i>intake@wildrootsrescue.org</p>
+          <p class="mb-3"><i class="bi bi-clock me-2 text-warning"></i>Intake Station: 8:00 AM &ndash; 7:00 PM Daily</p>
+          
+          <div class="footer-emergency-box">
+            <h6><i class="bi bi-exclamation-octagon-fill me-1"></i> Active Emergency?</h6>
+            <p class="small mb-0">Do not attempt to touch unfamiliar wildlife. Contact your state wildlife agency or licensed rehabilitator immediately.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+          &copy; 2026 Wildroots Rescue Center. All rights reserved.
+        </div>
+        <div class="d-flex gap-3">
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="documentation/index.html">Documentation</a>
+          <a href="coming-soon.html">Upcoming Programs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Back to Top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

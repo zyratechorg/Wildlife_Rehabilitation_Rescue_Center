@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coming Soon &mdash; Expanding Our Wildlife Sanctuary &mdash; Wildroots</title>
+  <meta name="description" content="A new chapter in wildlife rehabilitation is underway. Wildroots is expanding our 40-acre sanctuary with new conditioning aviaries and educational visitor trails.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" id="wr-bootstrap-css">
+  <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100 justify-content-between position-relative" style="background: linear-gradient(rgba(12, 21, 15, 0.88), rgba(12, 21, 15, 0.94)), url('assets/images/hero/hero-about.jpg') center/cover no-repeat fixed; color: #FAF7F0;">
+
+  <!-- Header Minimal -->
+  <header class="py-4" role="banner">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a class="navbar-brand text-white" href="index.html">
+        <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+        <span class="brand-title">
+          <span class="brand-main text-white">WILDROOTS</span>
+          <span class="brand-tag text-white-50">Rescue Center</span>
+        </span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2">
+        <button type="button" class="theme-toggle-btn border-secondary text-white bg-transparent" aria-label="Toggle theme">
+          <i class="bi bi-moon-stars-fill"></i>
+          <i class="bi bi-sun-fill"></i>
+        </button>
+          <!-- RTL Layout Switch -->
+          <button type="button" class="rtl-toggle-btn" id="rtlToggle" aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+        <a href="contact.html" class="btn-wr-secondary text-white border-light d-none d-sm-inline-flex">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Coming Soon Main Content -->
+  <main class="my-auto py-5 text-center" id="main-content">
+    <div class="container">
+      <div class="max-w-700 mx-auto">
+        <span class="eyebrow" style="color: var(--wr-amber);">Sanctuary Expansion &bull; Fall 2026</span>
+        <h1 class="display-1 text-white mb-3">Expanding Second Chances for Wildlife</h1>
+        <p class="lead mb-4 text-white-50">
+          We are constructing three new 120-foot continuous raptor flight corridors and an outdoor pediatric waterbird recovery basin. Our full digital portal launches soon.
+        </p>
+
+        <!-- Live Countdown Timer -->
+        <div id="comingSoonTimer" class="countdown-grid">
+          <div class="countdown-unit" style="background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.15);">
+            <span class="number text-white" id="cdDays">45</span>
+            <span class="label text-white-50">Days</span>
+          </div>
+          <div class="countdown-unit" style="background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.15);">
+            <span class="number" style="color: var(--wr-amber);" id="cdHours">14</span>
+            <span class="label text-white-50">Hours</span>
+          </div>
+          <div class="countdown-unit" style="background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.15);">
+            <span class="number text-white" id="cdMinutes">32</span>
+            <span class="label text-white-50">Minutes</span>
+          </div>
+          <div class="countdown-unit" style="background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.15);">
+            <span class="number" style="color: var(--wr-amber);" id="cdSeconds">08</span>
+            <span class="label text-white-50">Seconds</span>
+          </div>
+        </div>
+
+        <!-- Newsletter Signup Field -->
+        <div class="max-w-500 mx-auto mt-5">
+          <form class="needs-validation" novalidate>
+            <div class="input-group mb-2">
+              <input type="email" class="form-control bg-transparent text-white border-secondary py-3" placeholder="Enter your email for opening updates" required aria-label="Email Address">
+              <button class="btn btn-wr-primary px-4" type="submit">Notify Me</button>
+            </div>
+            <div class="invalid-feedback text-warning small">Please provide a valid email address.</div>
+            <small class="text-white-50 d-block mt-2">Zero spam. We send only seasonal release dispatches and open-house dates.</small>
+          </form>
+        </div>
+
+        <div class="d-flex justify-content-center gap-3 mt-4">
+          <a href="index.html" class="small text-white-50 text-decoration-underline">Return to Current Website</a>
+          <span class="text-white-50">&bull;</span>
+          <a href="wildlife-emergency.html" class="small text-warning text-decoration-underline">Wildlife Emergency Help</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Minimal -->
+  <footer class="py-4 text-white-50 small border-top border-secondary" role="contentinfo">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <a class="navbar-brand footer-brand" href="index.html">
+        <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="36" height="36">
+        <span class="brand-title">
+          <span class="brand-main text-white">WILDROOTS</span>
+          <span class="brand-tag text-white-50">Rescue Center</span>
+        </span>
+      </a>
+      <div class="footer-social-links">
+        <a href="https://facebook.com" class="footer-social-btn bg-dark text-white border-secondary" aria-label="Wildroots on Facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook"></i></a>
+        <a href="https://instagram.com" class="footer-social-btn bg-dark text-white border-secondary" aria-label="Wildroots on Instagram" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i></a>
+        <a href="https://twitter.com" class="footer-social-btn bg-dark text-white border-secondary" aria-label="Wildroots on X" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://youtube.com" class="footer-social-btn bg-dark text-white border-secondary" aria-label="Wildroots on YouTube" target="_blank" rel="noopener noreferrer"><i class="bi bi-youtube"></i></a>
+        <a href="https://linkedin.com" class="footer-social-btn bg-dark text-white border-secondary" aria-label="Wildroots on LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div>
+        &copy; 2026 Wildroots Rescue Center. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,472 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wildlife Emergency Response & Intake Triage &mdash; Wildroots Rescue Center</title>
+  <meta name="description" content="Report injured, orphaned, or distressed native wildlife. Access professional public safety instructions, triage guidelines, and online intake ticket submission.">
+  <link rel="canonical" href="https://wildrootsrescue.org/wildlife-emergency.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" id="wr-bootstrap-css">
+  <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="visually-hidden-focusable p-3 bg-dark text-white position-absolute top-0 start-0 z-3">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <nav class="navbar navbar-expand-xl py-3" aria-label="Main Navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+          <span class="brand-title">
+            <span class="brand-main">WILDROOTS</span>
+            <span class="brand-tag">Rescue Center</span>
+          </span>
+        </a>
+
+                <div class="collapse navbar-collapse d-none d-xl-flex justify-content-center" id="desktopNav">
+          <ul class="navbar-nav align-items-center gap-1">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Home
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="index.html"><i class="bi bi-house-door text-success me-2"></i>Home 1 &mdash; Storytelling</a></li>
+                <li><a class="dropdown-item" href="home-2.html"><i class="bi bi-compass text-success me-2"></i>Home 2 &mdash; Documentary & Case Study</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="rescue-rehabilitation.html">Rescue &amp; Rehabilitation</a></li>
+            <li class="nav-item"><a class="nav-link" href="wildlife-programs.html">Wildlife Programs</a></li>
+            <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+            <li class="nav-item"><a class="nav-link" href="volunteer.html">Volunteer</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+                <div class="d-flex align-items-center gap-2">
+          <!-- Light/Dark Theme Switch (Desktop only) -->
+          <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+            <i class="bi bi-sun-fill"></i>
+          </button>
+          <!-- RTL Layout Switch (Desktop only) -->
+          <button type="button" class="rtl-toggle-btn d-none d-xl-inline-flex" id="rtlToggle" aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+
+          <!-- Emergency CTA Button (Desktop only) -->
+          <a href="wildlife-emergency.html" class="btn-wr-emergency text-nowrap d-none d-xl-inline-flex">
+            <span class="pulse-dot"></span>
+            <span>Wildlife Emergency</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle (Mobile & Tab only) -->
+          <button class="navbar-toggler border-0 d-xl-none p-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNavDrawer" aria-controls="mobileNavDrawer" aria-label="Open Navigation Menu">
+            <i class="bi bi-list fs-2 text-primary"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNavDrawer" aria-labelledby="mobileNavDrawerLabel">
+    <div class="offcanvas-header">
+      <div class="d-flex align-items-center gap-2">
+        <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="32" height="32">
+        <h5 class="offcanvas-title font-heading mb-0" id="mobileNavDrawerLabel">Wildroots</h5>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <!-- Mobile Navigation Links (Exact Match with Desktop Navbar) -->
+      <div class="accordion offcanvas-nav" id="mobileNavAccordion">
+        <!-- Home Dropdown Accordion -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingMobileHome">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMobileHome" aria-expanded="false" aria-controls="collapseMobileHome">
+              Home
+            </button>
+          </h2>
+          <div id="collapseMobileHome" class="accordion-collapse collapse" aria-labelledby="headingMobileHome" data-bs-parent="#mobileNavAccordion">
+            <div class="accordion-body">
+              <a href="index.html">Home 1 &mdash; Storytelling</a>
+              <a href="home-2.html">Home 2 &mdash; Documentary &amp; Case Study</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="rescue-rehabilitation.html" class="nav-link">Rescue &amp; Rehabilitation</a>
+        <a href="wildlife-programs.html" class="nav-link">Wildlife Programs</a>
+        <a href="donate.html" class="nav-link">Donate</a>
+        <a href="volunteer.html" class="nav-link">Volunteer</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Drawer Actions: Theme, RTL & Emergency (Inside Menu Page) -->
+      <div class="drawer-actions mt-auto pt-3 border-top">
+        <div class="drawer-actions-row mb-3">
+          <div class="drawer-control-item">
+            <button type="button" class="theme-toggle-btn" aria-label="Toggle theme">
+              <i class="bi bi-moon-stars-fill"></i>
+              <i class="bi bi-sun-fill"></i>
+            </button>
+            <span class="drawer-control-label">Theme</span>
+          </div>
+          <div class="drawer-control-item">
+            <button type="button" class="rtl-toggle-btn" aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+            <span class="drawer-control-label">RTL Layout</span>
+          </div>
+        </div>
+        <a href="wildlife-emergency.html" class="btn-wr-emergency text-center w-100 py-3">
+          <span class="pulse-dot"></span>
+          <span>Wildlife Emergency</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    
+    <!-- Hero / Breadcrumb Header -->
+    <section class="section-py-sm bg-alt border-bottom text-center" aria-label="Page Header">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-2 small justify-content-center">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="rescue-rehabilitation.html">Rescue & Rehabilitation</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Wildlife Emergency</li>
+          </ol>
+        </nav>
+        <span class="eyebrow text-warning mx-auto">Urgent Wildlife Triage</span>
+        <h1 class="display-2 mb-3">Found Injured or Orphaned Wildlife?</h1>
+        <p class="lead mb-0 max-w-800 mx-auto">
+          Please review our immediate safety instructions below. If safe to do so, log an intake ticket with our center.
+        </p>
+      </div>
+    </section>
+
+    <!-- Critical Safety Protocol Notice Banner -->
+    <section class="py-4 bg-woodland-gradient text-white" aria-label="Emergency Handling Notice">
+      <div class="container">
+        <div class="emergency-safety-banner bg-transparent border-0 p-0 m-0">
+          <h4 class="text-warning mb-2"><i class="bi bi-exclamation-octagon-fill"></i> Critical Safety Rules for Finders</h4>
+          <p class="lead mb-2 text-white">Do not attempt to handle unfamiliar or dangerous wildlife unless specifically instructed by a licensed rehabilitator.</p>
+          <div class="row g-3 small text-white-50 mt-1">
+            <div class="col-md-4"><i class="bi bi-x-circle text-warning me-1"></i> Never give milk, food, or water by mouth.</div>
+            <div class="col-md-4"><i class="bi bi-x-circle text-warning me-1"></i> Never handle adult raptors, coyotes, or raccoons barehanded.</div>
+            <div class="col-md-4"><i class="bi bi-check-circle text-success me-1"></i> Keep the animal warm, dark, quiet, and away from children/pets.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency Form & Triage Guide Section -->
+    <section class="section-py" aria-labelledby="formSectionHeading">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Left Column: Form -->
+          <div class="col-lg-7">
+            <div class="wr-card p-4 p-md-5">
+              <span class="eyebrow">Online Intake Ticket</span>
+              <h2 id="formSectionHeading" class="h3 font-heading mb-2">Submit Wildlife Emergency Report</h2>
+              <p class="small text-muted mb-4">Complete the fields below with as much detail as possible to assist our medical triage team.</p>
+
+              <!-- Template Disclaimer -->
+              <div class="demo-disclaimer-banner mb-4">
+                <i class="bi bi-info-circle-fill"></i>
+                <div>
+                  <strong>Demonstration Notice:</strong> This intake form is a front-end template demonstration. Submissions will display a local confirmation dialog and will not dispatch real-world responders.
+                </div>
+              </div>
+
+              <!-- Form Start -->
+              <form id="wildlifeEmergencyForm" class="needs-validation" novalidate>
+                <!-- Row 1: Contact Details -->
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="reporterName" class="form-label">Your Full Name <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" id="reporterName" placeholder="e.g. Sarah Jenkins" required>
+                    <div class="invalid-feedback">Please provide your name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="reporterPhone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                    <input type="tel" class="form-control" id="reporterPhone" placeholder="e.g. (555) 234-5678" pattern="[0-9\s\(\)\-\+]{7,20}" required>
+                    <div class="invalid-feedback">Please enter a valid phone number.</div>
+                  </div>
+                </div>
+
+                <!-- Row 2: Email & Location -->
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="reporterEmail" class="form-label">Email Address <span class="text-danger">*</span></label>
+                    <input type="email" class="form-control" id="reporterEmail" placeholder="name@domain.com" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="emergencyLocation" class="form-label">Location / Landmark / Cross Streets <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" id="emergencyLocation" placeholder="e.g. Mile 4 on Oak Ridge Trail" required>
+                    <div class="invalid-feedback">Please state where the animal was found.</div>
+                  </div>
+                </div>
+
+                <!-- Wildlife Type Selection -->
+                <div class="mb-3">
+                  <label class="form-label d-block">Wildlife Classification <span class="text-danger">*</span></label>
+                  <div class="chip-grid">
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeType" id="typeBird" value="Bird" checked>
+                      <label for="typeBird"><i class="bi bi-feather me-1"></i> Bird / Raptor</label>
+                    </div>
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeType" id="typeMammal" value="Mammal">
+                      <label for="typeMammal"><i class="bi bi-bug me-1"></i> Mammal (Small/Large)</label>
+                    </div>
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeType" id="typeReptile" value="Reptile">
+                      <label for="typeReptile"><i class="bi bi-shield me-1"></i> Reptile / Turtle</label>
+                    </div>
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeType" id="typeAmphibian" value="Amphibian">
+                      <label for="typeAmphibian"><i class="bi bi-droplet me-1"></i> Amphibian</label>
+                    </div>
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeType" id="typeUnsure" value="Unsure">
+                      <label for="typeUnsure"><i class="bi bi-question-circle me-1"></i> Unsure</label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Condition Selection -->
+                <div class="mb-3">
+                  <label class="form-label d-block">Observed Condition <span class="text-danger">*</span></label>
+                  <div class="chip-grid">
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeCondition" id="condInjured" value="Injured" checked>
+                      <label for="condInjured">Visibly Injured / Bleeding</label>
+                    </div>
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeCondition" id="condOrphaned" value="Orphaned">
+                      <label for="condOrphaned">Orphaned / Nestling</label>
+                    </div>
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeCondition" id="condTrapped" value="Trapped">
+                      <label for="condTrapped">Trapped / Entangled</label>
+                    </div>
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeCondition" id="condWeak" value="Weak">
+                      <label for="condWeak">Weak / Cold / Lethargic</label>
+                    </div>
+                    <div class="chip-option">
+                      <input type="radio" name="wildlifeCondition" id="condOther" value="Other">
+                      <label for="condOther">Other / Uncertain</label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Number of Animals -->
+                <div class="mb-3">
+                  <label for="animalCount" class="form-label">Number of Animals Involved</label>
+                  <select class="form-select" id="animalCount">
+                    <option value="1" selected>1 Animal</option>
+                    <option value="2">2 Animals (e.g. Nest pair)</option>
+                    <option value="3+">3+ Animals (Litter / Clutch)</option>
+                  </select>
+                </div>
+
+                <!-- Situation Description -->
+                <div class="mb-3">
+                  <label for="emergencyDetails" class="form-label">What Happened? / Symptoms Observed <span class="text-danger">*</span></label>
+                  <textarea class="form-control" id="emergencyDetails" rows="4" placeholder="Describe how the animal was discovered, any known impacts (vehicle, window, dog encounter), and current behavior." required></textarea>
+                  <div class="invalid-feedback">Please provide brief details of the situation.</div>
+                </div>
+
+                <!-- Photo Upload with Preview -->
+                <div class="mb-4">
+                  <label class="form-label d-block">Upload Photo of Animal (Helps Triage Staff Identify Species)</label>
+                  <div class="file-upload-zone">
+                    <input type="file" id="emergencyPhotoUpload" class="visually-hidden" accept="image/*">
+                    <label for="emergencyPhotoUpload" class="cursor-pointer mb-0">
+                      <i class="bi bi-cloud-arrow-up text-success fs-1 d-block mb-2"></i>
+                      <span class="fw-semibold d-block">Click to browse or drag & drop photo here</span>
+                      <span class="small text-muted">Supports JPG, PNG, WebP (Max 10MB)</span>
+                    </label>
+                  </div>
+                  <div id="photoPreviewContainer"></div>
+                </div>
+
+                <!-- Preferred Contact Method -->
+                <div class="mb-4">
+                  <label class="form-label d-block">Best Method to Reach You Immediately</label>
+                  <div class="d-flex gap-3 flex-wrap">
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="contactPref" id="prefPhone" value="Phone" checked>
+                      <label class="form-check-label small" for="prefPhone">Phone Call</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="contactPref" id="prefText" value="Text">
+                      <label class="form-check-label small" for="prefText">SMS / Text</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="contactPref" id="prefEmail" value="Email">
+                      <label class="form-check-label small" for="prefEmail">Email</label>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn-wr-emergency w-100 py-3 fs-6">
+                  <i class="bi bi-send-fill me-1"></i> Submit Wildlife Emergency Ticket
+                </button>
+              </form>
+              <!-- Form End -->
+            </div>
+          </div>
+
+          <!-- Right Column: Immediate First Aid & Triage Guidance -->
+          <div class="col-lg-5">
+            <div class="sticky-top" style="top: 100px;">
+              <div class="wr-card bg-alt border-0 mb-4">
+                <span class="eyebrow">Immediate Action</span>
+                <h3 class="h4 font-heading mb-3">While You Wait for Guidance</h3>
+                
+                <div class="d-flex flex-column gap-3">
+                  <div class="p-3 wr-card rounded-3 border">
+                    <h6 class="fw-bold mb-1"><i class="bi bi-box2 text-success me-2"></i>1. Prepare Safe Containment</h6>
+                    <p class="small text-muted mb-0">If safe to contain, gently invert an open cardboard box over the animal and slide a thin piece of cardboard underneath.</p>
+                  </div>
+
+                  <div class="p-3 wr-card rounded-3 border">
+                    <h6 class="fw-bold mb-1"><i class="bi bi-thermometer-sun text-success me-2"></i>2. Provide Gentle Warmth</h6>
+                    <p class="small text-muted mb-0">Place a bottle filled with warm (not boiling) tap water wrapped in a cloth against the outside of the container.</p>
+                  </div>
+
+                  <div class="p-3 wr-card rounded-3 border">
+                    <h6 class="fw-bold mb-1"><i class="bi bi-door-closed text-success me-2"></i>3. Place in Quiet Dark Room</h6>
+                    <p class="small text-muted mb-0">A bathroom, closet, or heated garage away from household sounds, barking dogs, and television noise.</p>
+                  </div>
+
+                  <div class="p-3 wr-card rounded-3 border">
+                    <h6 class="fw-bold mb-1"><i class="bi bi-slash-circle text-danger me-2"></i>4. Resist Feeding</h6>
+                    <p class="small text-muted mb-0">Feeding an animal in shock or with internal injuries can cause fatal organ distress. No food or water until examined.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- General Emergency Contact Info -->
+              <div class="wr-card">
+                <h5 class="font-heading mb-3">Official Wildlife Resources</h5>
+                <p class="small text-muted mb-3">
+                  If this animal is a bear, cougar, adult deer, or displaying signs of rabies, please contact your state wildlife law enforcement division directly.
+                </p>
+                <div class="small d-flex flex-column gap-2 text-muted">
+                  <div><strong>Wildroots Clinic Receiving:</strong> 8:00 AM &ndash; 7:00 PM Daily</div>
+                  <div><strong>Facility Location:</strong> 4800 Wildwood Ridge Road</div>
+                  <div><strong>Email Dispatch:</strong> intake@wildrootsrescue.org</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand footer-brand mb-3" href="index.html">
+            <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+            <span class="brand-title">
+              <span class="brand-main">WILDROOTS</span>
+              <span class="brand-tag">Rescue Center</span>
+            </span>
+          </a>
+          <p class="mb-3">
+            A fictional non-profit wildlife hospital and rehabilitation sanctuary dedicated to emergency rescue, clinical care, and the release of native wildlife.
+          </p>
+          <div class="footer-social-links d-flex align-items-center gap-2 mb-3">
+            <a href="https://facebook.com" class="footer-social-btn" aria-label="Wildroots on Facebook" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com" class="footer-social-btn" aria-label="Wildroots on Instagram" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com" class="footer-social-btn" aria-label="Wildroots on X" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com" class="footer-social-btn" aria-label="Wildroots on YouTube" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-youtube"></i>
+            </a>
+            <a href="https://linkedin.com" class="footer-social-btn" aria-label="Wildroots on LinkedIn" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+          <p class="small text-muted mb-0">
+            Fictional Template Demonstration. No real veterinary care, commercial services, or government certifications are represented.
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h5>Rescue & Rehab</h5>
+          <ul class="footer-links">
+            <li><a href="rescue-rehabilitation.html">Overview</a></li>
+            <li><a href="intake.html">Intake & Assessment</a></li>
+            <li><a href="rehabilitation.html">Rehabilitation Care</a></li>
+            <li><a href="release-programs.html">Release Programs</a></li>
+            <li><a href="care-process.html">6-Stage Pathway</a></li>
+            <li><a href="wildlife-emergency.html" class="text-warning">Emergency Triage</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h5>Get Involved</h5>
+          <ul class="footer-links">
+            <li><a href="donate.html">Donate to Wildlife</a></li>
+            <li><a href="volunteer.html">Volunteer Opportunities</a></li>
+            <li><a href="species.html">Species We Help</a></li>
+            <li><a href="conservation-education.html">Conservation Education</a></li>
+            <li><a href="community-outreach.html">Community Outreach</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h5>Contact & Hours</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt me-2 text-warning"></i>4800 Wildwood Ridge Road, Oak Ridge</p>
+          <p class="mb-1"><i class="bi bi-envelope me-2 text-warning"></i>intake@wildrootsrescue.org</p>
+          <p class="mb-3"><i class="bi bi-clock me-2 text-warning"></i>Intake Station: 8:00 AM &ndash; 7:00 PM Daily</p>
+          
+          <div class="footer-emergency-box">
+            <h6><i class="bi bi-exclamation-octagon-fill me-1"></i> Active Emergency?</h6>
+            <p class="small mb-0">Do not attempt to touch unfamiliar wildlife. Contact your state wildlife agency or licensed rehabilitator immediately.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+          &copy; 2026 Wildroots Rescue Center. All rights reserved.
+        </div>
+        <div class="d-flex gap-3">
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="documentation/index.html">Documentation</a>
+          <a href="coming-soon.html">Upcoming Programs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Back to Top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

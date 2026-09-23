@@ -1,0 +1,350 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Outreach & Public Engagement &mdash; Wildroots Rescue Center</title>
+  <meta name="description" content="Discover Wildroots community outreach: public school seminars, civic club lectures, seasonal volunteer habitat restoration days, and community science monitoring.">
+  <link rel="canonical" href="https://wildrootsrescue.org/community-outreach.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" id="wr-bootstrap-css">
+  <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="visually-hidden-focusable p-3 bg-dark text-white position-absolute top-0 start-0 z-3">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <nav class="navbar navbar-expand-xl py-3" aria-label="Main Navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+          <span class="brand-title">
+            <span class="brand-main">WILDROOTS</span>
+            <span class="brand-tag">Rescue Center</span>
+          </span>
+        </a>
+
+                <div class="collapse navbar-collapse d-none d-xl-flex justify-content-center" id="desktopNav">
+          <ul class="navbar-nav align-items-center gap-1">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Home
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="index.html"><i class="bi bi-house-door text-success me-2"></i>Home 1 &mdash; Storytelling</a></li>
+                <li><a class="dropdown-item" href="home-2.html"><i class="bi bi-compass text-success me-2"></i>Home 2 &mdash; Documentary & Case Study</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="rescue-rehabilitation.html">Rescue &amp; Rehabilitation</a></li>
+            <li class="nav-item"><a class="nav-link active" href="wildlife-programs.html">Wildlife Programs</a></li>
+            <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+            <li class="nav-item"><a class="nav-link" href="volunteer.html">Volunteer</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+                <div class="d-flex align-items-center gap-2">
+          <!-- Light/Dark Theme Switch (Desktop only) -->
+          <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+            <i class="bi bi-sun-fill"></i>
+          </button>
+          <!-- RTL Layout Switch (Desktop only) -->
+          <button type="button" class="rtl-toggle-btn d-none d-xl-inline-flex" id="rtlToggle" aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+
+          <!-- Emergency CTA Button (Desktop only) -->
+          <a href="wildlife-emergency.html" class="btn-wr-emergency text-nowrap d-none d-xl-inline-flex">
+            <span class="pulse-dot"></span>
+            <span>Wildlife Emergency</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle (Mobile & Tab only) -->
+          <button class="navbar-toggler border-0 d-xl-none p-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNavDrawer" aria-controls="mobileNavDrawer" aria-label="Open Navigation Menu">
+            <i class="bi bi-list fs-2 text-primary"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNavDrawer" aria-labelledby="mobileNavDrawerLabel">
+    <div class="offcanvas-header">
+      <div class="d-flex align-items-center gap-2">
+        <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="32" height="32">
+        <h5 class="offcanvas-title font-heading mb-0" id="mobileNavDrawerLabel">Wildroots</h5>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <!-- Mobile Navigation Links (Exact Match with Desktop Navbar) -->
+      <div class="accordion offcanvas-nav" id="mobileNavAccordion">
+        <!-- Home Dropdown Accordion -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingMobileHome">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMobileHome" aria-expanded="false" aria-controls="collapseMobileHome">
+              Home
+            </button>
+          </h2>
+          <div id="collapseMobileHome" class="accordion-collapse collapse" aria-labelledby="headingMobileHome" data-bs-parent="#mobileNavAccordion">
+            <div class="accordion-body">
+              <a href="index.html">Home 1 &mdash; Storytelling</a>
+              <a href="home-2.html">Home 2 &mdash; Documentary &amp; Case Study</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="rescue-rehabilitation.html" class="nav-link">Rescue &amp; Rehabilitation</a>
+        <a href="wildlife-programs.html" class="nav-link active">Wildlife Programs</a>
+        <a href="donate.html" class="nav-link">Donate</a>
+        <a href="volunteer.html" class="nav-link">Volunteer</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Drawer Actions: Theme, RTL & Emergency (Inside Menu Page) -->
+      <div class="drawer-actions mt-auto pt-3 border-top">
+        <div class="drawer-actions-row mb-3">
+          <div class="drawer-control-item">
+            <button type="button" class="theme-toggle-btn" aria-label="Toggle theme">
+              <i class="bi bi-moon-stars-fill"></i>
+              <i class="bi bi-sun-fill"></i>
+            </button>
+            <span class="drawer-control-label">Theme</span>
+          </div>
+          <div class="drawer-control-item">
+            <button type="button" class="rtl-toggle-btn" aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+            <span class="drawer-control-label">RTL Layout</span>
+          </div>
+        </div>
+        <a href="wildlife-emergency.html" class="btn-wr-emergency text-center w-100 py-3">
+          <span class="pulse-dot"></span>
+          <span>Wildlife Emergency</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    
+    <!-- Hero / Breadcrumb Header -->
+    <section class="section-py-sm bg-alt border-bottom" aria-label="Page Header">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-2 small">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="wildlife-programs.html">Wildlife Programs</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Community Outreach</li>
+          </ol>
+        </nav>
+        <span class="eyebrow">Grassroots Conservation Engagement</span>
+        <h1 class="display-2 mb-3">Community Outreach & Action</h1>
+        <p class="lead mb-0 max-w-800">
+          Connecting regional communities with practical stewardship: classroom presentations, volunteer workdays, and habitat preservation projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Outreach Programs Grid -->
+    <section class="section-py" aria-labelledby="outreachActivitiesHeading">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5">
+          <span class="eyebrow">Empowering Local Citizens</span>
+          <h2 id="outreachActivitiesHeading" class="mb-3">Four Ways We Engage Our Region</h2>
+          <p class="lead">Protecting wildlife requires active cooperation between educators, municipal planners, and passionate community members.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Col 1 -->
+          <div class="col-md-6">
+            <div class="wr-card">
+              <div class="wr-card-img-wrap" style="aspect-ratio: 16/9;">
+                <img src="assets/images/nature/education-talk.jpg" alt="Children attending school wildlife seminar" loading="lazy">
+              </div>
+              <span class="badge-amber mb-2">School Classrooms</span>
+              <h3 class="h4 font-heading mb-2">K-12 Youth Nature Curriculum</h3>
+              <p class="small text-muted flex-grow-1">
+                Age-tailored science presentations demonstrating food webs, owl pellet dissection, and local native species adaptations, inspiring the next generation of biologists.
+              </p>
+              <div class="pt-3 border-top">
+                <a href="contact.html" class="small fw-bold">Request a School Visit &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 2 -->
+          <div class="col-md-6">
+            <div class="wr-card">
+              <div class="wr-card-img-wrap" style="aspect-ratio: 16/9;">
+                <img src="assets/images/volunteers/volunteer-habitat.jpg" alt="Volunteers restoring native wetland" loading="lazy">
+              </div>
+              <span class="badge-amber mb-2">Volunteer Stewardship</span>
+              <h3 class="h4 font-heading mb-2">Community Habitat Workdays</h3>
+              <p class="small text-muted flex-grow-1">
+                Seasonal weekend workdays removing invasive multiflora rose, planting native elderberry and dogwood bushes, and constructing nesting boxes for eastern bluebirds and barn owls.
+              </p>
+              <div class="pt-3 border-top">
+                <a href="volunteer.html" class="small fw-bold">Join Upcoming Workday &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 3 -->
+          <div class="col-md-6">
+            <div class="wr-card">
+              <div class="wr-card-img-wrap" style="aspect-ratio: 16/9;">
+                <img src="assets/images/nature/forest-sanctuary.jpg" alt="Guided nature trail walk" loading="lazy">
+              </div>
+              <span class="badge-amber mb-2">Public Lectures</span>
+              <h3 class="h4 font-heading mb-2">Civic Talks & Coexistence Seminars</h3>
+              <p class="small text-muted flex-grow-1">
+                Presentations tailored for homeowner associations, rotary clubs, and gardening societies on humane exclusion methods, bat maternity roost safety, and coyote awareness.
+              </p>
+              <div class="pt-3 border-top">
+                <a href="conservation-education.html" class="small fw-bold">View Topics List &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 4 -->
+          <div class="col-md-6">
+            <div class="wr-card">
+              <div class="wr-card-img-wrap" style="aspect-ratio: 16/9;">
+                <img src="assets/images/volunteers/volunteer-care.jpg" alt="Wildlife triage training class" loading="lazy">
+              </div>
+              <span class="badge-amber mb-2">Citizen Science</span>
+              <h3 class="h4 font-heading mb-2">Trained Volunteer Driver Network</h3>
+              <p class="small text-muted flex-grow-1">
+                Empowering trained citizens with cardboard transport carriers, safety gloves, and dispatch guidelines to shuttle injured patients from remote rural areas to our central hospital.
+              </p>
+              <div class="pt-3 border-top">
+                <a href="volunteer-details.html" class="small fw-bold">Become a Driver &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support CTA -->
+    <section class="section-py bg-woodland-gradient text-white text-center" aria-label="Book Program">
+      <div class="container">
+        <div class="max-w-700 mx-auto">
+          <span class="eyebrow" style="color: var(--wr-amber);">Connect With Wildroots</span>
+          <h2 class="display-3 text-white mb-3">Partner With Us for Community Education.</h2>
+          <p class="lead mb-4" style="color: #D2E2D6;">
+            Interested in booking a speaker for your organization or participating in our next riparian corridor cleanup? Get in touch with our outreach coordinator.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="contact.html" class="btn-wr-primary bg-light text-dark border-0 py-3 px-4">
+              Schedule an Event Inquiry
+            </a>
+            <a href="volunteer.html" class="btn-wr-secondary text-white border-light py-3 px-4">
+              Volunteer for Events
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand footer-brand mb-3" href="index.html">
+            <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+            <span class="brand-title">
+              <span class="brand-main">WILDROOTS</span>
+              <span class="brand-tag">Rescue Center</span>
+            </span>
+          </a>
+          <p class="mb-3">
+            A fictional non-profit wildlife hospital and rehabilitation sanctuary dedicated to emergency rescue, clinical care, and the release of native wildlife.
+          </p>
+          <div class="footer-social-links d-flex align-items-center gap-2 mb-3">
+            <a href="https://facebook.com" class="footer-social-btn" aria-label="Wildroots on Facebook" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com" class="footer-social-btn" aria-label="Wildroots on Instagram" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com" class="footer-social-btn" aria-label="Wildroots on X" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com" class="footer-social-btn" aria-label="Wildroots on YouTube" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-youtube"></i>
+            </a>
+            <a href="https://linkedin.com" class="footer-social-btn" aria-label="Wildroots on LinkedIn" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+          <p class="small text-muted mb-0">
+            Fictional Template Demonstration. No real veterinary care, commercial services, or government certifications are represented.
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h5>Rescue & Rehab</h5>
+          <ul class="footer-links">
+            <li><a href="rescue-rehabilitation.html">Overview</a></li>
+            <li><a href="intake.html">Intake & Assessment</a></li>
+            <li><a href="rehabilitation.html">Rehabilitation Care</a></li>
+            <li><a href="release-programs.html">Release Programs</a></li>
+            <li><a href="care-process.html">6-Stage Pathway</a></li>
+            <li><a href="wildlife-emergency.html" class="text-warning">Emergency Triage</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h5>Get Involved</h5>
+          <ul class="footer-links">
+            <li><a href="donate.html">Donate to Wildlife</a></li>
+            <li><a href="volunteer.html">Volunteer Opportunities</a></li>
+            <li><a href="species.html">Species We Help</a></li>
+            <li><a href="conservation-education.html">Conservation Education</a></li>
+            <li><a href="community-outreach.html">Community Outreach</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h5>Contact & Hours</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt me-2 text-warning"></i>4800 Wildwood Ridge Road, Oak Ridge</p>
+          <p class="mb-1"><i class="bi bi-envelope me-2 text-warning"></i>intake@wildrootsrescue.org</p>
+          <p class="mb-3"><i class="bi bi-clock me-2 text-warning"></i>Intake Station: 8:00 AM &ndash; 7:00 PM Daily</p>
+          
+          <div class="footer-emergency-box">
+            <h6><i class="bi bi-exclamation-octagon-fill me-1"></i> Active Emergency?</h6>
+            <p class="small mb-0">Do not attempt to touch unfamiliar wildlife. Contact your state wildlife agency or licensed rehabilitator immediately.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+          &copy; 2026 Wildroots Rescue Center. All rights reserved.
+        </div>
+        <div class="d-flex gap-3">
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="documentation/index.html">Documentation</a>
+          <a href="coming-soon.html">Upcoming Programs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Back to Top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

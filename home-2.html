@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home 2 (Documentary Edition) &mdash; Wildroots Rescue Center</title>
+  <meta name="description"
+    content="An editorial documentary perspective on wildlife rehabilitation, from clinical intake to scientific flight conditioning and ecological return to the wild.">
+  <link rel="canonical" href="https://wildrootsrescue.org/home-2.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <!-- CSS Vendors & Styles -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" id="wr-bootstrap-css">
+  <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('wildroots_theme_preference');
+      if (t) { document.documentElement.setAttribute('data-bs-theme', t); document.documentElement.setAttribute('data-theme', t); }
+      var d = localStorage.getItem('wildroots_rtl_preference');
+      if (d === 'rtl') {
+        document.documentElement.setAttribute('dir', 'rtl');
+        document.documentElement.setAttribute('lang', 'ar');
+        var b = document.getElementById('wr-bootstrap-css');
+        if (b) b.setAttribute('href', 'assets/css/bootstrap.rtl.min.css');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content"
+    class="visually-hidden-focusable p-3 bg-dark text-white position-absolute top-0 start-0 z-3">Skip to main
+    content</a>
+
+  <!-- Sticky Main Header & Navbar -->
+  <header class="site-header" role="banner">
+    <nav class="navbar navbar-expand-xl py-3" aria-label="Main Navigation">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+          <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+          <span class="brand-title">
+            <span class="brand-main">WILDROOTS</span>
+            <span class="brand-tag">Rescue Center</span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Items -->
+        <div class="collapse navbar-collapse d-none d-xl-flex justify-content-center" id="desktopNav">
+          <ul class="navbar-nav align-items-center gap-1">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Home
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="index.html"><i class="bi bi-house-door text-success me-2"></i>Home 1
+                    &mdash; Storytelling</a></li>
+                <li><a class="dropdown-item active" href="home-2.html"><i
+                      class="bi bi-compass text-success me-2"></i>Home 2 &mdash; Documentary & Case Study</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="rescue-rehabilitation.html">Rescue &amp; Rehabilitation</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="wildlife-programs.html">Wildlife Programs</a></li>
+            <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+            <li class="nav-item"><a class="nav-link" href="volunteer.html">Volunteer</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Action Controls -->
+        <div class="d-flex align-items-center gap-2">
+          <!-- Light/Dark Theme Switch (Desktop only) -->
+          <button type="button" class="theme-toggle-btn d-none d-xl-inline-flex" aria-label="Toggle theme">
+            <i class="bi bi-moon-stars-fill"></i>
+            <i class="bi bi-sun-fill"></i>
+          </button>
+          <!-- RTL Layout Switch (Desktop only) -->
+          <button type="button" class="rtl-toggle-btn d-none d-xl-inline-flex" id="rtlToggle"
+            aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+
+          <!-- Emergency CTA Button (Desktop only) -->
+          <a href="wildlife-emergency.html" class="btn-wr-emergency text-nowrap d-none d-xl-inline-flex">
+            <span class="pulse-dot"></span>
+            <span>Wildlife Emergency</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle (Mobile & Tab only) -->
+          <button class="navbar-toggler border-0 d-xl-none p-2" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#mobileNavDrawer" aria-controls="mobileNavDrawer" aria-label="Open Navigation Menu">
+            <i class="bi bi-list fs-2 text-primary"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNavDrawer" aria-labelledby="mobileNavDrawerLabel">
+    <div class="offcanvas-header">
+      <div class="d-flex align-items-center gap-2">
+        <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="32" height="32">
+        <h5 class="offcanvas-title font-heading mb-0" id="mobileNavDrawerLabel">Wildroots</h5>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <!-- Mobile Navigation Links (Exact Match with Desktop Navbar) -->
+      <div class="accordion offcanvas-nav" id="mobileNavAccordion">
+        <!-- Home Dropdown Accordion -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingMobileHome">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseMobileHome" aria-expanded="false" aria-controls="collapseMobileHome">
+              Home
+            </button>
+          </h2>
+          <div id="collapseMobileHome" class="accordion-collapse collapse" aria-labelledby="headingMobileHome"
+            data-bs-parent="#mobileNavAccordion">
+            <div class="accordion-body">
+              <a href="index.html">Home 1 &mdash; Storytelling</a>
+              <a href="home-2.html" class="active">Home 2 &mdash; Documentary &amp; Case Study</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="rescue-rehabilitation.html" class="nav-link">Rescue &amp; Rehabilitation</a>
+        <a href="wildlife-programs.html" class="nav-link">Wildlife Programs</a>
+        <a href="donate.html" class="nav-link">Donate</a>
+        <a href="volunteer.html" class="nav-link">Volunteer</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Drawer Actions: Theme, RTL & Emergency (Inside Menu Page) -->
+      <div class="drawer-actions mt-auto pt-3 border-top">
+        <div class="drawer-actions-row mb-3">
+          <div class="drawer-control-item">
+            <button type="button" class="theme-toggle-btn" aria-label="Toggle theme">
+              <i class="bi bi-moon-stars-fill"></i>
+              <i class="bi bi-sun-fill"></i>
+            </button>
+            <span class="drawer-control-label">Theme</span>
+          </div>
+          <div class="drawer-control-item">
+            <button type="button" class="rtl-toggle-btn" aria-label="Toggle RTL layout"
+              title="Toggle RTL layout">RTL</button>
+            <span class="drawer-control-label">RTL Layout</span>
+          </div>
+        </div>
+        <a href="wildlife-emergency.html" class="btn-wr-emergency text-center w-100 py-3">
+          <span class="pulse-dot"></span>
+          <span>Wildlife Emergency</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content Wrapper -->
+  <main id="main-content">
+
+    <!-- Split Screen Documentary Hero -->
+    <section class="hero-split py-5" aria-label="Documentary Hero">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-5">
+          <!-- Left Column: Editorial Manifesto -->
+          <div class="col-lg-6">
+            <div class="vertical-tags">
+              <span>// RESCUE</span>
+              <span>// RECOVER</span>
+              <span>// RETURN</span>
+            </div>
+            <h1 class="display-1 text-white mb-3">From Rescue to Release.</h1>
+            <p class="lead mb-4" style="color: #CEDECF;">
+              Every wild life belongs in the forest canopy, the meadow, or the riverbank. We bridge the critical gap
+              between traumatic human conflict and complete ecological freedom.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="care-process.html" class="btn-wr-primary bg-light text-dark border-0">
+                Explore Clinical Pathway
+              </a>
+              <a href="donate.html" class="btn-wr-secondary text-white border-light">
+                Support the Sanctuary
+              </a>
+            </div>
+            <!-- Editorial Highlights -->
+            <div class="row g-3 pt-3 border-top hero-split-stats"
+              style="border-top-color: rgba(255, 255, 255, 0.25) !important;">
+              <div class="col-sm-4">
+                <span class="fs-4 fw-bold d-block" style="color: #FFFFFF !important;">100%</span>
+                <span class="small stat-lbl d-block" style="color: #D2E2D6 !important;">Wild Instincts Preserved</span>
+              </div>
+              <div class="col-sm-4">
+                <span class="fs-4 fw-bold d-block" style="color: #FFFFFF !important;">40 Acres</span>
+                <span class="small stat-lbl d-block" style="color: #D2E2D6 !important;">Aviation Conditioning</span>
+              </div>
+              <div class="col-sm-4">
+                <span class="fs-4 fw-bold d-block" style="color: #FFFFFF !important;">Zero</span>
+                <span class="small stat-lbl d-block" style="color: #D2E2D6 !important;">Pet Commodification</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Documentary Wildlife Photo with Overlay -->
+          <div class="col-lg-6">
+            <div class="position-relative rounded-4 overflow-hidden shadow-lg border border-secondary hero-split-image">
+              <img src="assets/images/hero/hero-home2.jpg"
+                alt="Red-tailed Hawk perched intently on a mossy woodland perch" class="w-100"
+                style="min-height: 520px; object-fit: cover;">
+              <div class="position-absolute bottom-0 start-0 end-0 p-4"
+                style="background: linear-gradient(180deg, transparent 0%, rgba(8, 16, 10, 0.95) 100%);">
+                <span class="badge-amber mb-2">Subject: Buteo jamaicensis</span>
+                <h4 class="text-white font-heading h5 mb-1">Red-Tailed Hawk #24-118</h4>
+                <p class="small text-white-50 mb-0">Recovered from right wing secondary feather impingement. Flying at
+                  full maneuverability in flight corridor 3.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Case Study (Horizontal Timeline) -->
+    <section class="section-py" aria-labelledby="caseStudyHeading">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-4">
+          <div class="col-lg-7">
+            <span class="eyebrow">Documentary Timeline</span>
+            <h2 id="caseStudyHeading" class="mb-2">A Journey Back to the Wild</h2>
+            <p class="lead mb-0">Follow Case #24-049: The 64-day rehabilitation trajectory of a female Red Fox kit
+              recovered from a construction embankment.</p>
+          </div>
+          <div class="col-lg-auto">
+            <a href="care-process.html" class="btn-wr-secondary">Full Case Pathway &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Horizontal Timeline Grid (2 cards per row at 1024px with 5th card centered) -->
+        <div class="timeline-horizontal timeline-1024-2col">
+          <div class="timeline-step">
+            <span class="timeline-step-badge">Stage 01 &bull; Day 1</span>
+            <h4 class="h6 font-heading mb-2">Fluid Resuscitation</h4>
+            <p class="small text-muted mb-0">Found hypothermic and dehydrated. Placed in quiet pediatric incubator;
+              warmed slowly with balanced electrolyte fluids.</p>
+          </div>
+
+          <div class="timeline-step">
+            <span class="timeline-step-badge">Stage 02 &bull; Day 7</span>
+            <h4 class="h6 font-heading mb-2">Species-Specific Diet</h4>
+            <p class="small text-muted mb-0">Transitioned to whole foods, live prey recognition exercises, and
+              introduced to surrogate kit sibling to prevent human bonding.</p>
+          </div>
+
+          <div class="timeline-step">
+            <span class="timeline-step-badge">Stage 03 &bull; Day 28</span>
+            <h4 class="h6 font-heading mb-2">Pre-Release Enclosure</h4>
+            <p class="small text-muted mb-0">Moved to outdoor 1/2-acre naturalized earth pen with underground burrow
+              structures, hollow logs, and native brush canopy.</p>
+          </div>
+
+          <div class="timeline-step">
+            <span class="timeline-step-badge">Stage 04 &bull; Day 52</span>
+            <h4 class="h6 font-heading mb-2">Wild Conditioning</h4>
+            <p class="small text-muted mb-0">Demonstrated vigorous fear response to human presence and canine scent
+              markers. Passed independent foraging tests.</p>
+          </div>
+
+          <div class="timeline-step">
+            <span class="timeline-step-badge">Stage 05 &bull; Day 64</span>
+            <h4 class="h6 font-heading mb-2">Soft-Release Return</h4>
+            <p class="small text-muted mb-0">Returned to a 3,000-acre contiguous state forest parcel with permanent
+              water access and legal hunting protections.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rehabilitation Programs Image Grid -->
+    <section class="section-py bg-alt" aria-labelledby="rehabGridHeading">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5">
+          <span class="eyebrow">Dedicated Enclosures & Care Units</span>
+          <h2 id="rehabGridHeading" class="mb-3">Rehabilitation Facilities in Action</h2>
+          <p class="lead">From sterile surgical suites to towering pine aviaries, our 40-acre campus is designed
+            specifically for wild recovery.</p>
+        </div>
+
+        <div class="row g-4 row-1024-2col">
+          <!-- Col 1 -->
+          <div class="col-md-6 col-lg-6 col-xl-4">
+            <div class="wr-card p-0 overflow-hidden">
+              <div class="wr-card-img-wrap mb-0" style="aspect-ratio: 16/11;">
+                <img src="assets/images/rescue/rescue-exam.jpg" alt="Veterinarian performing gentle exam"
+                  loading="lazy">
+              </div>
+              <div class="p-4">
+                <span class="badge-amber mb-2">Clinical Wing</span>
+                <h4 class="h5 font-heading mb-2">Emergency Intake & Diagnostic ICU</h4>
+                <p class="small text-muted mb-3">Diagnostic digital radiology, oxygen therapy chambers, and sterile
+                  surgical suites for acute stabilization.</p>
+                <a href="intake.html" class="small fw-bold">Explore Clinical Unit &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 2 -->
+          <div class="col-md-6 col-lg-6 col-xl-4">
+            <div class="wr-card p-0 overflow-hidden">
+              <div class="wr-card-img-wrap mb-0" style="aspect-ratio: 16/11;">
+                <img src="assets/images/rehabilitation/flight-pen.jpg" alt="Conditioning flight pen in forest"
+                  loading="lazy">
+              </div>
+              <div class="p-4">
+                <span class="badge-amber mb-2">Avian Aviaries</span>
+                <h4 class="h5 font-heading mb-2">Continuous Flight Corridors</h4>
+                <p class="small text-muted mb-3">100-foot specialized circular flight pens allowing eagles, hawks, and
+                  owls to rebuild flight endurance and banking control.</p>
+                <a href="rehabilitation.html" class="small fw-bold">Explore Aviaries &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 3 -->
+          <div class="col-md-6 col-lg-6 col-xl-4">
+            <div class="wr-card p-0 overflow-hidden">
+              <div class="wr-card-img-wrap mb-0" style="aspect-ratio: 16/11;">
+                <img src="assets/images/rehabilitation/conditioning.jpg" alt="Natural enclosure edge" loading="lazy">
+              </div>
+              <div class="p-4">
+                <span class="badge-amber mb-2">Mammal Habitats</span>
+                <h4 class="h5 font-heading mb-2">Natural Earth Burrows & Enclosures</h4>
+                <p class="small text-muted mb-3">Subterranean dens for foxes, raccoons, and opossums, encouraging
+                  natural digging and natural food caching behaviors.</p>
+                <a href="rehabilitation.html" class="small fw-bold">Explore Habitats &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conservation Manifesto Section -->
+    <section class="section-py bg-woodland-gradient" aria-labelledby="manifestoHeading">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="eyebrow" style="color: var(--wr-amber);">The Bigger Picture</span>
+            <h2 id="manifestoHeading" class="display-2 text-white mb-3">Rescue Is the Beginning.<br>Conservation Is the
+              Bigger Mission.</h2>
+            <p class="lead" style="color: #D2E4D5;">
+              Treating an injured hawk or orphaned fawn addresses an immediate crisis. But unless we protect the oak
+              ridge forest, restore wetlands, and teach communities how to co-exist without rodenticides, the cycle will
+              repeat.
+            </p>
+            <p style="color: #AEC4B2;">
+              Wildroots pairs compassionate hands-on veterinary rehabilitation with landscape-level habitat advocacy,
+              public school lectures, and citizen science tracking.
+            </p>
+            <div class="d-flex gap-3 pt-3">
+              <a href="conservation-education.html" class="btn-wr-primary bg-light text-dark border-0">
+                Explore Education Initiatives
+              </a>
+              <a href="about.html" class="btn-wr-secondary text-white border-light">
+                Our Ethical Philosophy
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="p-4 p-md-5 rounded-4 border"
+              style="background: rgba(255, 255, 255, 0.05); border-color: rgba(255, 255, 255, 0.1) !important;">
+              <h4 class="text-white font-heading mb-4">Core Principles of Wild Care</h4>
+              <div class="d-flex gap-3 mb-4">
+                <div class="fs-3" style="color: var(--wr-amber);"><i class="bi bi-shield-x"></i></div>
+                <div>
+                  <h6 class="text-white mb-1">Non-Habituation Standard</h6>
+                  <p class="small mb-0" style="color: #AEC4B2;">Caregivers wear ghillie suits or camouflage shielding
+                    during feedings to ensure patients never associate humans with food.</p>
+                </div>
+              </div>
+              <div class="d-flex gap-3 mb-4">
+                <div class="fs-3" style="color: var(--wr-amber);"><i class="bi bi-geo-alt-fill"></i></div>
+                <div>
+                  <h6 class="text-white mb-1">Original Territory Release</h6>
+                  <p class="small mb-0" style="color: #AEC4B2;">Whenever biologically safe, animals are returned within
+                    2 miles of their original intake point to protect established family groups.</p>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <div class="fs-3" style="color: var(--wr-amber);"><i class="bi bi-bandaid"></i></div>
+                <div>
+                  <h6 class="text-white mb-1">Humane Clinical Oversight</h6>
+                  <p class="small mb-0" style="color: #AEC4B2;">We refuse to compromise on quality of life. Animals that
+                    cannot achieve pain-free wild independence are ethically addressed.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volunteer & Community Showcase -->
+    <section class="section-py" aria-labelledby="communityHeading">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <span class="eyebrow">Grassroots Community</span>
+            <h2 id="communityHeading" class="mb-3">Powered by People Who Care for Nature.</h2>
+            <p class="lead mb-4">
+              Our 180+ volunteers are regular community members: teachers, students, tradespeople, retirees, and nature
+              advocates who contribute over 18,500 hours each year.
+            </p>
+            <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+              <li class="d-flex align-items-center gap-3">
+                <i class="bi bi-check-circle-fill text-success fs-5"></i>
+                <span>Certified Volunteer Training Academy</span>
+              </li>
+              <li class="d-flex align-items-center gap-3">
+                <i class="bi bi-check-circle-fill text-success fs-5"></i>
+                <span>Rapid Wildlife Transport Driver Network</span>
+              </li>
+              <li class="d-flex align-items-center gap-3">
+                <i class="bi bi-check-circle-fill text-success fs-5"></i>
+                <span>Weekend Habitat Restoration & Nest-Box Building</span>
+              </li>
+            </ul>
+            <a href="volunteer.html" class="btn-wr-primary">
+              <i class="bi bi-person-plus me-1"></i> Join Our Volunteer Team
+            </a>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-6">
+                <img src="assets/images/volunteers/volunteer-care.jpg" alt="Volunteer preparing clean bedding"
+                  class="w-100 rounded-4 shadow-sm mb-3" style="height: 240px; object-fit: cover;">
+                <img src="assets/images/nature/education-talk.jpg" alt="Outdoor educational presentation"
+                  class="w-100 rounded-4 shadow-sm" style="height: 180px; object-fit: cover;">
+              </div>
+              <div class="col-6 pt-4">
+                <img src="assets/images/volunteers/volunteer-habitat.jpg" alt="Volunteers working in woodland"
+                  class="w-100 rounded-4 shadow-sm mb-3" style="height: 180px; object-fit: cover;">
+                <img src="assets/images/release/release-owl.jpg" alt="Owl release at dusk"
+                  class="w-100 rounded-4 shadow-sm" style="height: 240px; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Donation Section -->
+    <section class="section-py bg-alt" aria-labelledby="editorialDonationHeading">
+      <div class="container">
+        <div class="wr-card p-4 p-md-5 border-0 shadow-lg text-center max-w-800 mx-auto"
+          style="background-color: var(--wr-bg-card);">
+          <span class="eyebrow mx-auto">Sustain the Mission</span>
+          <h2 id="editorialDonationHeading" class="display-3 mb-3">Help Keep the Rescue Moving.</h2>
+          <p class="lead mb-4">
+            From the smallest goldfinch to a 140-pound white-tailed doe, every patient requires specialized medication,
+            nutritious whole diets, and clean sanctuary grounds.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+            <a href="donate.html" class="btn-wr-primary py-3 px-4">
+              <i class="bi bi-heart-fill me-1"></i> Support the Center Today
+            </a>
+            <a href="wildlife-emergency.html" class="btn-wr-emergency py-3 px-4">
+              <span class="pulse-dot"></span> Report a Wildlife Emergency
+            </a>
+          </div>
+          <small class="text-muted">
+            Wildroots is a fictional non-profit template demonstration. To support real wildlife rehabilitation, please
+            contribute to your local licensed wildlife clinic.
+          </small>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Col 1: Brand & Mission -->
+        <div class="col-lg-4">
+          <a class="navbar-brand footer-brand mb-3" href="index.html">
+            <img src="assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="42" height="42">
+            <span class="brand-title">
+              <span class="brand-main">WILDROOTS</span>
+              <span class="brand-tag">Rescue Center</span>
+            </span>
+          </a>
+          <p class="mb-3">
+            A fictional non-profit wildlife hospital and rehabilitation sanctuary dedicated to emergency rescue,
+            clinical care, and the release of native wildlife.
+          </p>
+          <div class="footer-social-links d-flex align-items-center gap-2 mb-3">
+            <a href="https://facebook.com" class="footer-social-btn" aria-label="Wildroots on Facebook" target="_blank"
+              rel="noopener noreferrer">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com" class="footer-social-btn" aria-label="Wildroots on Instagram"
+              target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com" class="footer-social-btn" aria-label="Wildroots on X" target="_blank"
+              rel="noopener noreferrer">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com" class="footer-social-btn" aria-label="Wildroots on YouTube" target="_blank"
+              rel="noopener noreferrer">
+              <i class="bi bi-youtube"></i>
+            </a>
+            <a href="https://linkedin.com" class="footer-social-btn" aria-label="Wildroots on LinkedIn" target="_blank"
+              rel="noopener noreferrer">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+          <p class="small text-muted mb-0">
+            Fictional Template Demonstration. No real veterinary care, commercial services, or government certifications
+            are represented.
+          </p>
+        </div>
+
+        <!-- Col 2: Rescue & Rehabilitation -->
+        <div class="col-sm-6 col-lg-2">
+          <h5>Rescue & Rehab</h5>
+          <ul class="footer-links">
+            <li><a href="rescue-rehabilitation.html">Overview</a></li>
+            <li><a href="intake.html">Intake & Assessment</a></li>
+            <li><a href="rehabilitation.html">Rehabilitation Care</a></li>
+            <li><a href="release-programs.html">Release Programs</a></li>
+            <li><a href="care-process.html">6-Stage Pathway</a></li>
+            <li><a href="wildlife-emergency.html" class="text-warning">Emergency Triage</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Get Involved -->
+        <div class="col-sm-6 col-lg-3">
+          <h5>Get Involved</h5>
+          <ul class="footer-links">
+            <li><a href="donate.html">Donate to Wildlife</a></li>
+            <li><a href="volunteer.html">Volunteer Opportunities</a></li>
+            <li><a href="species.html">Species We Help</a></li>
+            <li><a href="conservation-education.html">Conservation Education</a></li>
+            <li><a href="community-outreach.html">Community Outreach</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Hours -->
+        <div class="col-lg-3">
+          <h5>Contact & Hours</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt me-2 text-warning"></i>4800 Wildwood Ridge Road, Oak Ridge</p>
+          <p class="mb-1"><i class="bi bi-envelope me-2 text-warning"></i>intake@wildrootsrescue.org</p>
+          <p class="mb-3"><i class="bi bi-clock me-2 text-warning"></i>Intake Station: 8:00 AM &ndash; 7:00 PM Daily</p>
+
+          <div class="footer-emergency-box">
+            <h6><i class="bi bi-exclamation-octagon-fill me-1"></i> Active Emergency?</h6>
+            <p class="small mb-0">Do not attempt to touch unfamiliar wildlife. Contact your state wildlife agency or
+              licensed rehabilitator immediately.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+          &copy; 2026 Wildroots Rescue Center. All rights reserved.
+        </div>
+        <div class="d-flex gap-3">
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="documentation/index.html">Documentation</a>
+          <a href="coming-soon.html">Upcoming Programs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button type="button" class="back-to-top" aria-label="Back to Top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript Vendors & Logic -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

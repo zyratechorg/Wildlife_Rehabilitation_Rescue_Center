@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentation — Wildroots Wildlife Rehabilitation & Rescue Template</title>
+  <meta name="description" content="Buyer and developer documentation for the Wildroots Wildlife Rehabilitation & Rescue HTML5/Bootstrap 5 template.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  
+  <link rel="stylesheet" href="../assets/css/bootstrap.min.css" id="wr-bootstrap-css">
+  <link rel="stylesheet" href="../assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  
+  <script>
+    (function() {
+      var t = localStorage.getItem('wildroots_theme_preference');
+      if (t) { document.documentElement.setAttribute('data-bs-theme', t); document.documentElement.setAttribute('data-theme', t); }
+      var d = localStorage.getItem('wildroots_rtl_preference');
+      if (d === 'rtl') {
+        document.documentElement.setAttribute('dir', 'rtl');
+        document.documentElement.setAttribute('lang', 'ar');
+        var b = document.getElementById('wr-bootstrap-css');
+        if (b) b.setAttribute('href', '../assets/css/bootstrap.rtl.min.css');
+      }
+    })();
+  </script>
+  
+  <style>
+    .doc-sidebar {
+      position: sticky;
+      top: 100px;
+      max-height: calc(100vh - 120px);
+      overflow-y: auto;
+    }
+    .doc-sidebar a {
+      display: block;
+      padding: 0.35rem 0.75rem;
+      color: var(--wr-text-secondary);
+      border-radius: var(--wr-radius-sm);
+      font-size: 0.9rem;
+      margin-bottom: 2px;
+    }
+    .doc-sidebar a:hover,
+    .doc-sidebar a.active {
+      background-color: var(--wr-primary-subtle);
+      color: var(--wr-primary);
+      font-weight: 600;
+    }
+    pre code {
+      display: block;
+      padding: 1.25rem;
+      background-color: #0E1A11;
+      color: #A3D8B0;
+      border-radius: var(--wr-radius-md);
+      font-size: 0.88rem;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <header class="site-header" role="banner">
+    <div class="container py-3 d-flex justify-content-between align-items-center">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="36" height="36">
+        <span class="brand-title">
+          <span class="brand-main">WILDROOTS</span>
+          <span class="brand-tag">Template Documentation</span>
+        </span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2">
+        <button type="button" class="theme-toggle-btn" aria-label="Toggle theme">
+          <i class="bi bi-moon-stars-fill"></i>
+          <i class="bi bi-sun-fill"></i>
+        </button>
+        <button type="button" class="rtl-toggle-btn" id="rtlToggle" aria-label="Toggle RTL layout" title="Toggle RTL layout">RTL</button>
+        <a href="../index.html" class="btn-wr-secondary d-none d-sm-inline-flex">View Live Website</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Docs Container -->
+  <div class="container py-5">
+    <div class="row g-5">
+      <!-- Sidebar Nav -->
+      <aside class="col-lg-3 d-none d-lg-block">
+        <div class="doc-sidebar p-3 bg-alt rounded-4 border">
+          <h6 class="font-heading mb-3 text-uppercase text-muted small fw-bold">Documentation</h6>
+          <nav>
+            <a href="#doc-overview" class="active">1. Overview & Stack</a>
+            <a href="#doc-structure">2. File Structure</a>
+            <a href="#doc-colors">3. Colors & Dark Mode</a>
+            <a href="#doc-typography">4. Typography</a>
+            <a href="#doc-components">5. Interactive Features</a>
+            <a href="#doc-forms">6. Form Integrations</a>
+            <a href="#doc-ethics">7. Disclaimers & Ethics</a>
+            <a href="#doc-credits">8. Credits & License</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Content Area -->
+      <main class="col-lg-9">
+        
+        <!-- 1. Overview -->
+        <section id="doc-overview" class="mb-5 pb-4 border-bottom">
+          <span class="eyebrow">Getting Started</span>
+          <h1 class="display-3 mb-3">Wildroots Rescue Template Documentation</h1>
+          <p class="lead">
+            Welcome to the official developer documentation for <strong>Wildroots Rescue Center</strong>, a premium multi-page HTML5, Bootstrap 5, CSS3, Vanilla JavaScript, and GSAP template created specifically for wildlife hospitals, rehabilitation sanctuaries, and conservation organizations.
+          </p>
+          <div class="row g-3 mt-2">
+            <div class="col-sm-4">
+              <div class="p-3 bg-alt rounded-3 border">
+                <strong>Pure Native Stack</strong>
+                <p class="small text-muted mb-0">No React, Vue, Angular, or complex build node_modules required. Runs directly in any browser.</p>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="p-3 bg-alt rounded-3 border">
+                <strong>Light & Dark Themes</strong>
+                <p class="small text-muted mb-0">Automatic OS theme detection with permanent localStorage user toggle preference.</p>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="p-3 bg-alt rounded-3 border">
+                <strong>22+ Complete HTML Pages</strong>
+                <p class="small text-muted mb-0">Hospital workflows, species directories, donation calculator, emergency forms, and story archives.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. File Structure -->
+        <section id="doc-structure" class="mb-5 pb-4 border-bottom">
+          <h2 class="h3 font-heading mb-3">2. File & Directory Structure</h2>
+          <p class="text-muted">The template is organized cleanly for easy customization and asset management:</p>
+          <pre><code>wildroots-rescue/
+├── index.html                   // Home 1: Storytelling Edition
+├── home-2.html                  // Home 2: Documentary & Case Study Edition
+├── rescue-rehabilitation.html   // Clinical Care Overview & Enclosures
+├── intake.html                  // Intake, Triage & Legal Logging
+├── rehabilitation.html          // Species Nutrition, Aviaries & Conditioning
+├── release-programs.html        // Release Readiness, Soft/Hard Release
+├── wildlife-emergency.html      // Emergency Intake Ticket Form
+├── care-process.html            // 6-Stage Visual Care Pathway
+├── wildlife-programs.html       // Program Overview & Corridors
+├── species.html                 // Native Species Directory & Filter
+├── species-details.html         // Detailed Species Profile (Barn Owl)
+├── conservation-education.html  // Public Coexistence Guide
+├── community-outreach.html      // School Seminars & Volunteer Drivers
+├── donate.html                  // Interactive Donation Calculator
+├── volunteer.html               // Volunteer Opportunities & FAQs
+├── volunteer-details.html       // Role Profile & Application Form
+├── about.html                   // Mission, Vision, 40-Acre Sanctuary, Team
+├── contact.html                 // General Inquiries & Visitation Policy
+├── 404.html                     // Nature-Themed Error Page
+├── coming-soon.html             // Launch Countdown & Newsletter
+├── assets/
+│   ├── css/
+│   │   ├── bootstrap.min.css    // Bootstrap 5.3.3
+│   │   ├── bootstrap-icons.min.css // Bootstrap Icons 1.11.3
+│   │   ├── fonts/               // Bootstrap Icons Webfonts
+│   │   └── style.css            // Master CSS Design System
+│   ├── js/
+│   │   ├── bootstrap.bundle.min.js
+│   │   ├── gsap.min.js          // GSAP 3.12.5 Animation Library
+│   │   └── main.js              // Master Vanilla JS Logic
+│   ├── images/
+│   │   ├── hero/                // Cinematic photography
+│   │   ├── wildlife/            // Species portraits
+│   │   ├── rescue/              // Clinical examination photos
+│   │   ├── rehabilitation/      // Aviaries & conditioning pens
+│   │   ├── release/             // Moments of release
+│   │   ├── volunteers/          // Team & community action
+│   │   ├── nature/              // Sanctuary forest landscapes
+│   │   └── stories/             // Patient case photo records
+│   └── icons/                   // Brand SVG logos & favicons
+└── documentation/
+    └── index.html               // This documentation</code></pre>
+        </section>
+
+        <!-- 3. Colors & Dark Mode -->
+        <section id="doc-colors" class="mb-5 pb-4 border-bottom">
+          <h2 class="h3 font-heading mb-3">3. Color Tokens & Dark Mode Theme</h2>
+          <p class="text-muted">
+            All brand colors and theme tokens are defined via CSS Custom Properties in <code>assets/css/style.css</code>. To rebrand the site, modify the root values:
+          </p>
+          <pre><code>/* Primary Nature Palette */
+:root {
+  --wr-primary: #1B3B22;          /* Forest Green */
+  --wr-primary-hover: #142E1B;
+  --wr-primary-light: #2D5836;
+  --wr-primary-subtle: #E8EFE9;
+  
+  --wr-woodland: #0E2313;         /* Deep Canopy Green */
+  --wr-amber: #D9822B;            /* Restrained Golden Amber */
+  --wr-amber-glow: rgba(217, 130, 43, 0.25);
+  
+  --wr-bg-main: #FAF7F0;          /* Warm Ivory Background */
+  --wr-bg-alt: #F3EFE6;
+  --wr-bg-card: #FFFFFF;
+  
+  --wr-text-primary: #1C241D;
+  --wr-text-secondary: #4A564C;
+}
+
+/* Dark Mode Tokens */
+[data-bs-theme="dark"],
+[data-theme="dark"] {
+  --wr-bg-main: #0C150F;          /* Dark Slate Moss */
+  --wr-bg-alt: #121E16;
+  --wr-bg-card: #15241B;
+  --wr-text-primary: #EDF3EE;
+  --wr-text-secondary: #B0C4B4;
+}</code></pre>
+        </section>
+
+        <!-- 4. Typography -->
+        <section id="doc-typography" class="mb-5 pb-4 border-bottom">
+          <h2 class="h3 font-heading mb-3">4. Typography & Fonts</h2>
+          <p class="text-muted">The template utilizes Google Fonts configured with clean system serif and sans-serif fallbacks:</p>
+          <ul>
+            <li><strong>Headings (Editorial):</strong> <code>'DM Serif Display', Georgia, serif</code></li>
+            <li><strong>Body & UI Controls:</strong> <code>'Plus Jakarta Sans', system-ui, sans-serif</code></li>
+            <li><strong>Labels, Badges & Eyebrows:</strong> <code>'Space Grotesk', monospace, sans-serif</code></li>
+          </ul>
+        </section>
+
+        <!-- 5. Interactive Features -->
+        <section id="doc-components" class="mb-5 pb-4 border-bottom">
+          <h2 class="h3 font-heading mb-3">5. Master JavaScript Features (assets/js/main.js)</h2>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="p-3 bg-alt rounded-3 border h-100">
+                <h6 class="fw-bold mb-1">Theme Toggle Engine</h6>
+                <p class="small text-muted mb-0">Checks <code>localStorage</code>, evaluates <code>prefers-color-scheme</code>, toggles <code>data-theme="dark"</code>, and flips sun/moon icons with zero layout shift.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 bg-alt rounded-3 border h-100">
+                <h6 class="fw-bold mb-1">Donation Calculator</h6>
+                <p class="small text-muted mb-0">Synchronizes preset buttons ($25, $50, $100, $250) with custom numerical input, calculates one-time vs monthly amounts, and updates real-time impact microcopy.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 bg-alt rounded-3 border h-100">
+                <h6 class="fw-bold mb-1">Wildlife Emergency Engine</h6>
+                <p class="small text-muted mb-0">Interactive drag-and-drop file upload with live image thumbnail rendering, chip option selection, client-side validation, and demo modal confirmation.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 bg-alt rounded-3 border h-100">
+                <h6 class="fw-bold mb-1">Dynamic Filtering & Lightbox</h6>
+                <p class="small text-muted mb-0">Filter story and species archives smoothly with data attributes. Any image with <code>data-wr-lightbox</code> opens automatically in a fullscreen viewer.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. Form Integrations -->
+        <section id="doc-forms" class="mb-5 pb-4 border-bottom">
+          <h2 class="h3 font-heading mb-3">6. Production Form & Payment Integrations</h2>
+          <p class="text-muted">
+            All forms in this template include standard HTML5 and Bootstrap 5 <code>needs-validation</code> classes. To connect them in production:
+          </p>
+          <div class="p-3 bg-alt rounded-3 border mb-3">
+            <h6 class="fw-bold mb-1">Connecting Contact & Volunteer Forms:</h6>
+            <p class="small text-muted mb-0">
+              Replace the form <code>addEventListener('submit')</code> demo handlers in <code>main.js</code> with your backend endpoint, PHP mailer script, or third-party service (Formspree, EmailJS, or Netlify Forms).
+            </p>
+          </div>
+          <div class="p-3 bg-alt rounded-3 border">
+            <h6 class="fw-bold mb-1">Connecting Donations:</h6>
+            <p class="small text-muted mb-0">
+              Integrate the selected amount and monthly flag with Stripe Checkout, PayPal Giving Fund, or Donorbox. No sensitive financial information should ever be handled directly without SSL and certified payment gateway SDKs.
+            </p>
+          </div>
+        </section>
+
+        <!-- 7. Ethics & Disclaimers -->
+        <section id="doc-ethics" class="mb-5 pb-4 border-bottom">
+          <h2 class="h3 font-heading mb-3">7. Disclaimers & Wildlife Ethics</h2>
+          <p class="text-muted">
+            This template is built following strict ethical standards for wildlife rehabilitation websites:
+          </p>
+          <ul class="text-muted small">
+            <li><strong>Non-Habituation Standard:</strong> Content emphasizes keeping wildlife wild, never treating native animals as pets or commercial attractions.</li>
+            <li><strong>Finder Safety Guidance:</strong> Prominently directs the public not to handle dangerous species or administer unauthorized home veterinary care.</li>
+            <li><strong>Template Transparency:</strong> All emergency forms and donation forms are transparently marked as front-end demonstrations to prevent confusion in active emergencies.</li>
+          </ul>
+        </section>
+
+        <!-- 8. Credits -->
+        <section id="doc-credits" class="mb-5">
+          <h2 class="h3 font-heading mb-3">8. Credits & Open Source Resources</h2>
+          <ul class="text-muted small">
+            <li><strong>Bootstrap 5.3.3:</strong> Licensed under MIT.</li>
+            <li><strong>Bootstrap Icons 1.11.3:</strong> Licensed under MIT.</li>
+            <li><strong>GSAP 3.12.5:</strong> GreenSock Animation Platform.</li>
+            <li><strong>Google Fonts:</strong> DM Serif Display, Plus Jakarta Sans, Space Grotesk.</li>
+            <li><strong>Photography:</strong> Curated authentic documentary photography via Unsplash.</li>
+          </ul>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer py-4" role="contentinfo">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <a class="navbar-brand footer-brand" href="../index.html">
+        <img src="../assets/icons/wildroots-logo.svg" alt="Wildroots Logo" width="36" height="36">
+        <span class="brand-title">
+          <span class="brand-main">WILDROOTS</span>
+          <span class="brand-tag">Rescue Center</span>
+        </span>
+      </a>
+      <div class="footer-social-links">
+        <a href="https://facebook.com" class="footer-social-btn" aria-label="Wildroots on Facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook"></i></a>
+        <a href="https://instagram.com" class="footer-social-btn" aria-label="Wildroots on Instagram" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i></a>
+        <a href="https://twitter.com" class="footer-social-btn" aria-label="Wildroots on X" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://youtube.com" class="footer-social-btn" aria-label="Wildroots on YouTube" target="_blank" rel="noopener noreferrer"><i class="bi bi-youtube"></i></a>
+        <a href="https://linkedin.com" class="footer-social-btn" aria-label="Wildroots on LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div class="small text-muted">
+        &copy; 2026 Wildroots Rescue Center. All rights reserved. HTML Template Documentation.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
