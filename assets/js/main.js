@@ -137,16 +137,32 @@
 
     // --- 3. ACTIVE NAV HIGHLIGHTER ---
     const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-    const navLinks = document.querySelectorAll('.navbar-nav .nav-link, .dropdown-item, .offcanvas-nav a');
-    navLinks.forEach(link => {
+    const allNavElements = document.querySelectorAll('.navbar-nav .nav-link, .dropdown-item, .offcanvas-nav .nav-link, .offcanvas-nav a');
+    
+    allNavElements.forEach(link => {
       const href = link.getAttribute('href');
-      if (href && (href === currentPath || (currentPath === '' && href === 'index.html'))) {
+      if (!href || href === '#') return;
+      
+      const isMatch = (href === currentPath) || 
+                      (currentPath === '' && href === 'index.html') ||
+                      (currentPath === 'index.html' && href === 'index.html') ||
+                      (currentPath === 'home-2.html' && href === 'home-2.html');
+      
+      if (isMatch) {
         link.classList.add('active');
-        // If inside a dropdown, highlight parent dropdown toggle
+        
+        // If inside desktop dropdown, highlight parent dropdown toggle
         const dropdownParent = link.closest('.dropdown');
         if (dropdownParent) {
           const toggle = dropdownParent.querySelector('.dropdown-toggle');
           if (toggle) toggle.classList.add('active');
+        }
+        
+        // If inside offcanvas accordion, highlight parent accordion button
+        const accordionItem = link.closest('.accordion-item');
+        if (accordionItem) {
+          const accButton = accordionItem.querySelector('.accordion-button');
+          if (accButton) accButton.classList.add('active');
         }
       }
     });
