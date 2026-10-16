@@ -2473,4 +2473,307 @@ a:hover {
   opacity: 0.95 !important;
 }
 
+/* ==========================================================================
+   Home 1: Species We Support 2x3 Grid & Larger Images
+   ========================================================================== */
+.species-showcase-card {
+  transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+  border: 1px solid var(--wr-border);
+  background-color: var(--wr-bg-card);
+  border-radius: var(--wr-radius-lg);
+}
+
+.species-showcase-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--wr-shadow-lg);
+  border-color: var(--wr-sage);
+}
+
+.species-showcase-card .species-image-frame {
+  position: relative;
+  display: inline-block;
+  border-radius: 50%;
+  padding: 6px;
+  background: var(--wr-primary-subtle);
+  border: 1px solid var(--wr-border);
+  box-shadow: 0 4px 14px rgba(27, 59, 34, 0.08);
+  transition: transform 0.4s ease, border-color 0.3s ease;
+}
+
+[data-bs-theme="dark"] .species-showcase-card .species-image-frame,
+[data-theme="dark"] .species-showcase-card .species-image-frame {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.species-showcase-card:hover .species-image-frame {
+  transform: scale(1.05);
+  border-color: var(--wr-primary);
+}
+
+.species-showcase-card .species-showcase-img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 575.98px) {
+  .species-showcase-card .species-showcase-img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+/* ==========================================================================
+   Home 2: Hero Image Overlay High-Contrast Visibility (Light & Dark Themes)
+   ========================================================================== */
+.hero-split-image {
+  position: relative;
+}
+
+.hero-image-overlay {
+  background: linear-gradient(180deg, rgba(5, 12, 7, 0) 0%, rgba(5, 12, 7, 0.6) 30%, rgba(5, 12, 7, 0.95) 100%) !important;
+  z-index: 2;
+}
+
+.hero-overlay-card {
+  background: rgba(10, 24, 15, 0.85) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.5) !important;
+}
+
+.hero-overlay-badge {
+  background: #D9822B !important;
+  color: #FFFFFF !important;
+  font-family: var(--wr-font-label);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--wr-radius-full);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  display: inline-block;
+}
+
+.hero-overlay-title {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+  letter-spacing: 0.01em;
+}
+
+.hero-overlay-desc {
+  color: #E6F0E8 !important;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  font-weight: 500;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+  opacity: 1 !important;
+}
+
+/* Home 2 Hero Dedicated Heading without double slashes */
+.hero-dedicated-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.hero-dedicated-eyebrow {
+  color: var(--wr-amber) !important;
+  font-family: var(--wr-font-label);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero-dedicated-pill {
+  background: rgba(217, 130, 43, 0.2);
+  color: #F8B555 !important;
+  border: 1px solid rgba(217, 130, 43, 0.4);
+  font-family: var(--wr-font-label);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--wr-radius-full);
+}
+
+/* ==========================================================================
+   Wildlife Page: First Section 4 Cards Dual Action Buttons
+   Web, Tablet, and Mobile Responsive
+   ========================================================================== */
+.card-action-group {
+  margin-top: auto;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--wr-border);
+  display: flex;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.btn-program-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--wr-primary);
+  color: #FFFFFF !important;
+  font-family: var(--wr-font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: var(--wr-radius-full);
+  border: 1.5px solid var(--wr-primary);
+  text-decoration: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(27, 59, 34, 0.12);
+  flex: 1 1 auto;
+  white-space: nowrap;
+}
+
+.btn-program-primary:hover {
+  background-color: var(--wr-primary-hover);
+  border-color: var(--wr-primary-hover);
+  color: #FFFFFF !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(27, 59, 34, 0.22);
+}
+
+.btn-program-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--wr-bg-main);
+  color: var(--wr-primary) !important;
+  font-family: var(--wr-font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: var(--wr-radius-full);
+  border: 1.5px solid var(--wr-border);
+  text-decoration: none;
+  transition: all 0.25s ease;
+  flex: 1 1 auto;
+  white-space: nowrap;
+}
+
+.btn-program-secondary:hover {
+  background-color: var(--wr-primary-subtle);
+  border-color: var(--wr-primary);
+  color: var(--wr-primary) !important;
+  transform: translateY(-2px);
+}
+
+[data-bs-theme="dark"] .btn-program-secondary,
+[data-theme="dark"] .btn-program-secondary {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #E2ECE4 !important;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+[data-bs-theme="dark"] .btn-program-secondary:hover,
+[data-theme="dark"] .btn-program-secondary:hover {
+  background-color: rgba(217, 130, 43, 0.15);
+  border-color: var(--wr-amber);
+  color: var(--wr-amber) !important;
+}
+
+@media (max-width: 575.98px) {
+  .card-action-group {
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+  .btn-program-primary,
+  .btn-program-secondary {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 0.92rem;
+    white-space: normal;
+  }
+}
+
+/* ==========================================================================
+   Donate Page: Complete Contribution Button (Mobile & Desktop)
+   ========================================================================== */
+.btn-donate-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, #1B3B22 0%, #2D5836 100%);
+  color: #FFFFFF !important;
+  font-family: var(--wr-font-body);
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 0.95rem 1.75rem;
+  border-radius: var(--wr-radius-full);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 6px 20px rgba(27, 59, 34, 0.28);
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-donate-submit:hover {
+  background: linear-gradient(135deg, #2D5836 0%, #1B3B22 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(27, 59, 34, 0.38);
+  color: #FFFFFF !important;
+}
+
+.btn-donate-submit .btn-donate-label {
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: 0.01em;
+}
+
+.btn-donate-submit .donation-summary-badge {
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-donate-submit .donation-summary-amount {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  padding: 0.25rem 0.85rem;
+  border-radius: var(--wr-radius-full);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: normal;
+  backdrop-filter: blur(4px);
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+  .btn-donate-submit {
+    flex-direction: column;
+    padding: 1rem 1.25rem;
+    gap: 0.45rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(27, 59, 34, 0.32);
+  }
+
+  .btn-donate-submit .btn-donate-label {
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+
+  .btn-donate-submit .donation-summary-amount {
+    font-size: 0.9rem;
+    padding: 0.35rem 1.15rem;
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.15);
+  }
+}
+
+
 
